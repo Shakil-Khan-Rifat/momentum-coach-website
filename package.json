@@ -1,0 +1,12 @@
+{
+  "name": "momentum-coach",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fitness coach demo site with an AI Transformation Assessment that turns visitors into booked calls",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": { "node": ">=18" }
+}

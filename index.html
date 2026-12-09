@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Momentum Coaching · Stop starting over</title>
+  <meta name="description" content="Online fitness coaching with Jordan Reyes. Take the free 90-second Transformation Assessment and get your personal 4-week plan." />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="scroll-bar" aria-hidden="true"></div>
+  <div class="cursor" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <a href="#top" class="logo" aria-label="Momentum Coaching home">
+      <span class="logo-mark"><i></i></span>MOMENTUM
+    </a>
+    <nav class="nav-links">
+      <a href="#method">Method</a>
+      <a href="#results">Results</a>
+      <a href="#coach">Coach</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+    <button class="btn btn-volt btn-sm magnetic" data-open-quiz>Free assessment <span class="arr">→</span></button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="blob b1"></div><div class="blob b2"></div>
+        <div class="grid-lines"></div>
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="pulse-dot"></span> Online coaching · 3 spots open this month</p>
+        <h1 class="hero-title" aria-label="Stop starting over.">
+          <span class="line"><span class="split">STOP</span></span>
+          <span class="line"><span class="split outline">STARTING</span></span>
+          <span class="line"><span class="split">OVER<em>.</em></span></span>
+        </h1>
+        <p class="hero-sub reveal">Coaching built around your schedule, your body and the reasons it hasn't stuck before. Answer 10 questions and get your first 4 weeks, written for you, in 90 seconds.</p>
+        <div class="hero-ctas reveal">
+          <button class="btn btn-volt btn-lg magnetic" data-open-quiz>
+            Get my free plan <span class="arr">→</span>
+          </button>
+          <a href="#method" class="btn btn-ghost btn-lg">See how it works</a>
+        </div>
+        <div class="hero-proof reveal">
+          <div class="avatars">
+            <span style="--h:18">PR</span><span style="--h:200">MK</span><span style="--h:330">EL</span><span style="--h:80">AJ</span>
+          </div>
+          <p><strong>1,240+</strong> people coached<br /><span class="stars">★★★★★</span> 4.9 average rating</p>
+        </div>
+      </div>
+
+      <!-- live dashboard visual -->
+      <div class="hero-visual" data-tilt>
+        <div class="panel panel-main">
+          <div class="panel-head">
+            <span class="mono">LIVE · SESSION 14</span>
+            <span class="rec"><i></i> REC</span>
+          </div>
+          <div class="bpm">
+            <span class="bpm-num" data-bpm>142</span><span class="bpm-unit">BPM</span>
+          </div>
+          <svg class="ekg" viewBox="0 0 400 90" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 45 L60 45 L75 45 L85 20 L95 72 L105 8 L118 60 L128 45 L190 45 L205 45 L215 24 L225 68 L235 10 L248 58 L258 45 L320 45 L335 45 L345 22 L355 70 L365 8 L378 60 L388 45 L400 45" />
+          </svg>
+          <div class="rings">
+            <div class="ring" style="--p:82;--c:var(--volt)"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle class="fg" cx="60" cy="60" r="50"/></svg><div><b>82%</b><small>Strength</small></div></div>
+            <div class="ring" style="--p:64;--c:var(--ember)"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle class="fg" cx="60" cy="60" r="50"/></svg><div><b>64%</b><small>Cardio</small></div></div>
+            <div class="ring" style="--p:91;--c:var(--sky)"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="50"/><circle class="fg" cx="60" cy="60" r="50"/></svg><div><b>91%</b><small>Habits</small></div></div>
+          </div>
+        </div>
+        <div class="chip chip-1 float"><span class="chip-ico">↓</span><div><b>−8.4 kg</b><small>12 weeks · Priya</small></div></div>
+        <div class="chip chip-2 float" style="--d:1.2s"><span class="chip-ico ember">⚡</span><div><b>+32% squat</b><small>New PR today</small></div></div>
+        <div class="chip chip-3 float" style="--d:.6s"><span class="chip-ico sky">✓</span><div><b>Check-in done</b><small>Coach replied in 14 min</small></div></div>
+      </div>
+
+      <a href="#marquee" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee-wrap" id="marquee" aria-label="Coaching focus areas">
+      <div class="marquee tilt-a"><div class="track">
+        <span>FAT LOSS</span><i>✦</i><span>STRENGTH</span><i>✦</i><span>MUSCLE</span><i>✦</i><span>HABITS</span><i>✦</i><span>ENERGY</span><i>✦</i><span>CONFIDENCE</span><i>✦</i>
+        <span>FAT LOSS</span><i>✦</i><span>STRENGTH</span><i>✦</i><span>MUSCLE</span><i>✦</i><span>HABITS</span><i>✦</i><span>ENERGY</span><i>✦</i><span>CONFIDENCE</span><i>✦</i>
+      </div></div>
+      <div class="marquee tilt-b reverse"><div class="track">
+        <span>NO CRASH DIETS</span><i>●</i><span>NO COOKIE-CUTTER PLANS</span><i>●</i><span>NO GUESSWORK</span><i>●</i>
+        <span>NO CRASH DIETS</span><i>●</i><span>NO COOKIE-CUTTER PLANS</span><i>●</i><span>NO GUESSWORK</span><i>●</i>
+      </div></div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section class="section problem">
+      <div class="container">
+        <p class="kicker reveal">01 — The real problem</p>
+        <h2 class="h2 reveal">You don't need more motivation.<br /><span class="grad">You need a plan that fits your life.</span></h2>
+        <div class="problem-grid">
+          <article class="pcard reveal" data-spot>
+            <span class="pcard-n">87%</span>
+            <h3>quit generic programs by week 3</h3>
+            <p>Not because they're lazy. Because the plan was written for someone with a different job, body and schedule.</p>
+          </article>
+          <article class="pcard reveal" data-spot>
+            <span class="pcard-n">5×</span>
+            <h3>the average client has "started over"</h3>
+            <p>Crash diet, rebound, repeat. Every restart costs confidence. We build the version that doesn't need restarting.</p>
+          </article>
+          <article class="pcard reveal" data-spot>
+            <span class="pcard-n">14<small>min</small></span>
+            <h3>average coach reply time</h3>
+            <p>Real accountability means a human who notices when you go quiet, and adjusts before you fall off.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- METHOD -->
+    <section class="section method" id="method">
+      <div class="container method-inner">
+        <div class="method-sticky">
+          <p class="kicker reveal">02 — The method</p>
+          <h2 class="h2 reveal">Three phases.<br />One direction:<br /><span class="volt">forward.</span></h2>
+          <div class="method-progress" aria-hidden="true"><span></span></div>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step-n">01</span>
+            <div>
+              <h3>Assess</h3>
+              <p>Your goal, history, schedule, food and what's failed before. The free assessment gives you a written 4-week preview instantly.</p>
+              <ul class="tags"><li>10 questions</li><li>90 seconds</li><li>Personal plan</li></ul>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step-n">02</span>
+            <div>
+              <h3>Build</h3>
+              <p>Training that fits the days you actually have, at home or in the gym. Nutrition habits, not meal-plan prison. Weekly video check-ins.</p>
+              <ul class="tags"><li>Custom training</li><li>Habit-based nutrition</li><li>Form reviews</li></ul>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step-n">03</span>
+            <div>
+              <h3>Own it</h3>
+              <p>We taper the coaching as your skills grow, so you leave knowing how to run your own training for life.</p>
+              <ul class="tags"><li>Self-coaching skills</li><li>Maintenance plan</li><li>Alumni group</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- RESULTS -->
+    <section class="section results" id="results">
+      <div class="container">
+        <div class="stats">
+          <div class="stat reveal"><b data-count="1240" data-suffix="+">0</b><span>clients coached</span></div>
+          <div class="stat reveal"><b data-count="9600" data-suffix=" kg">0</b><span>fat lost, collectively</span></div>
+          <div class="stat reveal"><b data-count="94" data-suffix="%">0</b><span>still training after 1 year</span></div>
+          <div class="stat reveal"><b data-count="4.9" data-dec="1" data-suffix="★">0</b><span>average review</span></div>
+        </div>
+
+        <p class="kicker reveal">03 — Results</p>
+        <h2 class="h2 reveal">Real people. <span class="grad">Real schedules.</span></h2>
+
+        <div class="testis">
+          <figure class="testi reveal" data-spot>
+            <div class="testi-top"><span class="avatar" style="--h:18">PR</span><div><b>Priya, 31</b><small>Product manager · 4 days/wk</small></div><span class="badge">−8.4 kg</span></div>
+            <blockquote>"Every diet I tried died in week three. Jordan literally planned for week three. Lost the weight before my wedding and kept it off."</blockquote>
+          </figure>
+          <figure class="testi reveal" data-spot>
+            <div class="testi-top"><span class="avatar" style="--h:200">MK</span><div><b>Marcus, 41</b><small>Dad of two · home gym</small></div><span class="badge ember">+6 kg lean</span></div>
+            <blockquote>"Three 45-minute sessions a week in my garage. Best shape of my life at 41. The plan works because it fits."</blockquote>
+          </figure>
+          <figure class="testi reveal" data-spot>
+            <div class="testi-top"><span class="avatar" style="--h:330">EL</span><div><b>Elena, 52</b><small>First-time lifter</small></div><span class="badge sky">Hiked Peru</span></div>
+            <blockquote>"I'd never touched a barbell and had a bad knee. Eight weeks later I hiked the Inca Trail without a single twinge."</blockquote>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ASSESSMENT CTA -->
+    <section class="section assess-cta">
+      <div class="container">
+        <div class="assess-card" data-spot>
+          <div class="assess-copy">
+            <p class="kicker dark reveal">Free · 90 seconds · no card</p>
+            <h2 class="h2 reveal">Get your first 4 weeks,<br />written for you.</h2>
+            <p class="reveal">Answer 10 quick questions. I'll send back a personal plan preview, right here on the page, based on your goal, schedule and what's held you back before.</p>
+            <button class="btn btn-ink btn-lg magnetic reveal" data-open-quiz>Start the assessment <span class="arr">→</span></button>
+          </div>
+          <div class="assess-preview reveal" aria-hidden="true">
+            <div class="mini-q"><span class="mono">Q3 / 10</span><b>What's your main goal?</b>
+              <div class="mini-opts"><span>Lose fat</span><span class="on">Build muscle</span><span>Get stronger</span><span>Feel athletic</span></div>
+            </div>
+            <div class="mini-plan"><span class="mono">YOUR PLAN · WEEK 1</span><b>Build the base</b><i></i><i></i><i class="s"></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COACH -->
+    <section class="section coach" id="coach">
+      <div class="container coach-inner">
+        <div class="coach-photo reveal">
+          <div class="monogram">JR</div>
+          <svg class="spin-badge" viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" /></defs>
+            <text><textPath href="#circ">CERTIFIED COACH ✦ 10 YEARS ✦ 1,240 CLIENTS ✦ </textPath></text>
+          </svg>
+          <div class="coach-tag">Jordan Reyes<br /><small>Head coach</small></div>
+        </div>
+        <div class="coach-copy">
+          <p class="kicker reveal">04 — Your coach</p>
+          <h2 class="h2 reveal">I've started over too.<br /><span class="grad">Twelve times.</span></h2>
+          <p class="reveal">I spent my twenties bouncing between bulking, cutting and quitting. What finally worked wasn't a better program. It was a plan that respected my actual life, and someone checking in when I wanted to disappear.</p>
+          <p class="reveal">Ten years and 1,240 clients later, that's still the whole idea: fewer rules, better habits, and a coach who notices.</p>
+          <ul class="creds reveal">
+            <li><b>NSCA-CSCS</b><span>Strength &amp; conditioning</span></li>
+            <li><b>Precision Nutrition L2</b><span>Habit-based nutrition</span></li>
+            <li><b>10 yrs</b><span>Coaching online &amp; in person</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <p class="kicker reveal center">05 — Coaching plans</p>
+        <h2 class="h2 reveal center">Pick your pace.</h2>
+        <div class="plans">
+          <article class="plan reveal" data-spot>
+            <h3>Foundations</h3>
+            <p class="price"><b>$99</b>/mo</p>
+            <p class="plan-desc">App-based program with monthly check-ins.</p>
+            <ul><li>Custom training plan</li><li>Habit nutrition guide</li><li>Monthly video check-in</li><li>Community group</li></ul>
+            <button class="btn btn-ghost" data-open-quiz>Start with assessment</button>
+          </article>
+          <article class="plan featured reveal" data-spot>
+            <span class="ribbon">Most popular</span>
+            <h3>1:1 Coaching</h3>
+            <p class="price"><b>$249</b>/mo</p>
+            <p class="plan-desc">The full thing. Most clients start here.</p>
+            <ul><li>Everything in Foundations</li><li>Weekly video check-ins</li><li>Form reviews within 24h</li><li>Direct WhatsApp access</li><li>Plan adjusted every week</li></ul>
+            <button class="btn btn-volt magnetic" data-open-quiz>Start with assessment</button>
+          </article>
+          <article class="plan reveal" data-spot>
+            <h3>Elite</h3>
+            <p class="price"><b>$449</b>/mo</p>
+            <p class="plan-desc">For deadlines: weddings, comps, big trips.</p>
+            <ul><li>Everything in 1:1</li><li>Twice-weekly calls</li><li>Daily food feedback</li><li>Travel &amp; event planning</li></ul>
+            <button class="btn btn-ghost" data-open-quiz>Start with assessment</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq">
+      <div class="container narrow">
+        <p class="kicker reveal center">06 — Questions</p>
+        <h2 class="h2 reveal center">Good questions.</h2>
+        <div class="faq-list">
+          <details class="reveal"><summary>Is the assessment really free?</summary><p>Yes. No card, no catch. You get your 4-week preview on screen straight away. If you want the full plan and coaching, you can book a free 20-minute call.</p></details>
+          <details class="reveal"><summary>I've never trained before. Is this for me?</summary><p>Absolutely. About a third of clients are complete beginners. Week one is about learning five movements well, not punishing yourself.</p></details>
+          <details class="reveal"><summary>Do I need a gym?</summary><p>No. Plans are written for whatever you have: a full gym, a pair of dumbbells, or just the floor.</p></details>
+          <details class="reveal"><summary>Will I have to follow a strict meal plan?</summary><p>No. We build nutrition habits one at a time around foods you already eat. No banned foods, no shakes you have to buy.</p></details>
+          <details class="reveal"><summary>What happens on the free call?</summary><p>We go through your plan, your questions, and whether coaching is a good fit. If it isn't, I'll tell you, and point you to something better.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final">
+      <div class="final-bg" aria-hidden="true"><div class="blob b3"></div></div>
+      <h2 class="final-title reveal">Your next<br /><span class="outline">restart</span><br />is your last.</h2>
+      <button class="btn btn-volt btn-xl magnetic reveal" data-open-quiz>Take the free assessment <span class="arr">→</span></button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#top" class="logo"><span class="logo-mark"><i></i></span>MOMENTUM</a>
+      <p>© 2026 Momentum Coaching. Demo site.</p>
+      <a href="/dashboard" class="footer-link">Coach login →</a>
+    </div>
+  </footer>
+
+  <!-- ===================== ASSESSMENT OVERLAY ===================== -->
+  <div class="quiz" id="quiz" role="dialog" aria-modal="true" aria-labelledby="quiz-title" hidden>
+    <div class="quiz-top">
+      <a class="logo" href="#top" data-close-quiz><span class="logo-mark"><i></i></span>MOMENTUM</a>
+      <div class="quiz-progress" aria-hidden="true"><span></span></div>
+      <span class="quiz-count mono" aria-live="polite"></span>
+      <button class="quiz-close" data-close-quiz aria-label="Close assessment">✕</button>
+    </div>
+    <h2 id="quiz-title" class="sr-only">Transformation Assessment</h2>
+    <div class="quiz-stage"></div>
+    <div class="quiz-nav">
+      <button class="btn btn-ghost" data-back>← Back</button>
+      <button class="btn btn-volt magnetic" data-next>Continue <span class="arr">→</span></button>
+    </div>
+  </div>
+
+  <!-- BOOKING -->
+  <div class="modal" id="booking" role="dialog" aria-modal="true" aria-labelledby="book-title" hidden>
+    <div class="modal-card">
+      <button class="quiz-close" data-close-modal aria-label="Close">✕</button>
+      <p class="kicker">Free · 20 min · video call</p>
+      <h3 id="book-title" class="h3">Pick a time with Jordan</h3>
+      <div class="days"></div>
+      <div class="slots"></div>
+      <button class="btn btn-volt btn-lg wide" data-confirm-book disabled>Confirm my call</button>
+      <p class="book-note mono">Times shown in your local time zone</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

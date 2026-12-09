@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leads · Momentum Coaching</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+<body class="dash-body">
+  <!-- LOGIN -->
+  <section class="login" id="login" hidden>
+    <form class="login-card">
+      <a href="/" class="logo"><span class="logo-mark"><i></i></span>MOMENTUM</a>
+      <h1 class="h3">Coach dashboard</h1>
+      <div class="field"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" required /></div>
+      <p class="q-error" role="alert"></p>
+      <button class="btn btn-volt btn-lg wide">Sign in <span class="arr">→</span></button>
+      <p class="mono login-hint">Demo password: coach123</p>
+    </form>
+  </section>
+
+  <!-- APP -->
+  <div class="dash" id="app" hidden>
+    <aside class="side">
+      <a href="/" class="logo"><span class="logo-mark"><i></i></span>MOMENTUM</a>
+      <nav>
+        <a class="on" href="#">◉ Leads</a>
+        <a href="/" target="_blank" rel="noopener">↗ View website</a>
+      </nav>
+      <div class="side-card">
+        <p class="mono">THIS WEEK</p>
+        <b data-k="week">0</b>
+        <span>new assessments</span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="dash-head">
+        <div>
+          <p class="kicker">Transformation Assessment</p>
+          <h1 class="h2">Your leads</h1>
+        </div>
+        <button class="btn btn-ghost btn-sm" data-refresh>↻ Refresh</button>
+      </header>
+
+      <section class="kpis">
+        <div class="kpi"><span>Total leads</span><b data-k="total">0</b><i class="spark"></i></div>
+        <div class="kpi hot"><span>🔥 Hot leads</span><b data-k="hot">0</b><small>Score 65+</small></div>
+        <div class="kpi"><span>Calls booked</span><b data-k="booked">0</b><small data-k="bookRate"></small></div>
+        <div class="kpi"><span>Became clients</span><b data-k="clients">0</b><small data-k="pipeline"></small></div>
+      </section>
+
+      <div class="toolbar">
+        <div class="tabs" role="tablist">
+          <button class="on" data-f="all">All</button>
+          <button data-f="hot">Hot</button>
+          <button data-f="warm">Warm</button>
+          <button data-f="cold">Cold</button>
+          <button data-f="booked">Booked</button>
+          <span class="tab-ink"></span>
+        </div>
+        <input class="search" type="search" placeholder="Search name or goal…" aria-label="Search leads" />
+      </div>
+
+      <div class="lead-list" aria-live="polite"></div>
+    </main>
+  </div>
+
+  <!-- DRAWER -->
+  <div class="drawer-bg" hidden></div>
+  <aside class="drawer" aria-label="Lead details" hidden></aside>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

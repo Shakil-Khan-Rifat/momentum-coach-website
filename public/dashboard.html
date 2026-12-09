@@ -16,7 +16,7 @@
   <!-- LOGIN -->
   <section class="login" id="login" hidden>
     <form class="login-card">
-      <a href="/" class="logo"><span class="logo-mark"><i></i></span>MOMENTUM</a>
+      <a href="./" class="logo"><span class="logo-mark"><i></i></span>MOMENTUM</a>
       <h1 class="h3">Coach dashboard</h1>
       <div class="field"><label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" required /></div>
       <p class="q-error" role="alert"></p>
@@ -28,10 +28,10 @@
   <!-- APP -->
   <div class="dash" id="app" hidden>
     <aside class="side">
-      <a href="/" class="logo"><span class="logo-mark"><i></i></span>MOMENTUM</a>
+      <a href="./" class="logo"><span class="logo-mark"><i></i></span>MOMENTUM</a>
       <nav>
         <a class="on" href="#">◉ Leads</a>
-        <a href="/" target="_blank" rel="noopener">↗ View website</a>
+        <a href="./" target="_blank" rel="noopener">↗ View website</a>
       </nav>
       <div class="side-card">
         <p class="mono">THIS WEEK</p>
@@ -68,6 +68,7 @@
         <input class="search" type="search" placeholder="Search name or goal…" aria-label="Search leads" />
       </div>
 
+      <p class="demo-note" hidden>Demo mode: plans use templates instead of AI, and leads are saved in this browser only. Run <code>node server.js</code> with a Gemini key for the full version.</p>
       <div class="lead-list" aria-live="polite"></div>
     </main>
   </div>
@@ -76,6 +77,8 @@
   <div class="drawer-bg" hidden></div>
   <aside class="drawer" aria-label="Lead details" hidden></aside>
 
+  <script src="shared.js"></script>
+  <script src="api.js"></script>
   <script src="dashboard.js"></script>
 </body>
 </html>

@@ -22,9 +22,15 @@ node server.js
 
 ## How the AI works
 
-`server.js` calls Gemini (`GEMINI_MODEL`, default `gemini-3.5-flash`, falls back to `gemini-3.5-flash-lite`) with a JSON schema, so one call returns the visitor's plan, the coach briefing and the follow-up messages. The key stays on the server. If Gemini is unreachable a template plan is used so the funnel never breaks. The lead score is rule-based (budget, timeline, deadline, schedule, WhatsApp given, past failures) so coaches can trust it.
+`server.js` calls Gemini (`GEMINI_MODEL`, default `gemini-3.5-flash`, falls back to `gemini-3.5-flash-lite`) with a JSON schema, so one call returns the visitor's plan, the coach briefing and the follow-up messages. The key stays on the server. Scoring, the template plan and the sample leads live in `public/shared.js`, used by both the server and the static build. If Gemini is unreachable a template plan is used so the funnel never breaks. The lead score is rule-based (budget, timeline, deadline, schedule, WhatsApp given, past failures) so coaches can trust it.
 
 Assessments are rate-limited to 6 per IP per 10 minutes. Leads are stored in `data/leads.json` (gitignored), seeded with 5 sample leads on first run.
+
+## Static demo (GitHub Pages)
+
+Live demo: https://shakil-khan-rifat.github.io/momentum-coach-website/
+
+The `gh-pages` branch holds the contents of `public/`; GitHub Pages serves it. To update it from the monorepo: `git subtree split --prefix=momentum-coach/public HEAD` and push the result to `gh-pages`. With no server behind it, `public/api.js` answers the same calls in the browser: the assessment uses the template plan instead of Gemini, and leads are kept in the visitor's own browser (localStorage), so the dashboard opens without a password and shows a "demo mode" note. Everything else, animations, quiz, booking, scoring and follow-up timeline, works the same. The Gemini key is never put in the static site.
 
 ## Demo limits
 

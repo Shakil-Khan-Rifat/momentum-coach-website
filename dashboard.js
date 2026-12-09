@@ -17,9 +17,10 @@
   document.documentElement.style.setProperty('--warm', '#ffc53d');
 
   async function load() {
-    const r = await fetch('/api/leads');
+    const r = await MomentumApi.call('GET', '/api/leads');
     if (r.status === 401) { $('#login').hidden = false; $('#app').hidden = true; return; }
-    const data = await r.json();
+    const data = r.data;
+    $('.demo-note').hidden = !data.local;
     leads = data.leads;
     $('#login').hidden = true; $('#app').hidden = false;
     renderKpis(); renderList(); moveInk();
@@ -28,7 +29,7 @@
   // login
   $('.login-card').addEventListener('submit', async (e) => {
     e.preventDefault();
-    const r = await fetch('/api/login', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password: $('#pw').value }) });
+    const r = await MomentumApi.call('POST', '/api/login', { password: $('#pw').value });
     if (!r.ok) { $('.login .q-error').textContent = 'Wrong password'; return; }
     load();
   });
@@ -131,12 +132,12 @@
     $('.quiz-close', drawer).onclick = close;
     $('.d-actions', drawer).onclick = async (e) => {
       const b = e.target.closest('[data-st]'); if (!b) return;
-      const r = await fetch(`/api/leads/${id}`, { method: 'PATCH', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ status: b.dataset.st }) });
-      if (r.ok) { Object.assign(l, await r.json()); renderKpis(); renderList(); openLead(id); }
+      const r = await MomentumApi.call('PATCH', `/api/leads/${id}`, { status: b.dataset.st });
+      if (r.ok) { Object.assign(l, r.data); renderKpis(); renderList(); openLead(id); }
     };
     $('[data-del]', drawer).onclick = async () => {
       if (!confirm(`Delete ${a.name}'s lead? This can't be undone.`)) return;
-      await fetch(`/api/leads/${id}`, { method: 'DELETE' });
+      await MomentumApi.call('DELETE', `/api/leads/${id}`);
       leads = leads.filter((x) => x.id !== id); close(); renderKpis(); renderList();
     };
   }

@@ -196,8 +196,8 @@
 
     let data;
     try {
-      const r = await fetch('/api/assess', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(ans) });
-      data = await r.json();
+      const r = await MomentumApi.call('POST', '/api/assess', ans);
+      data = r.data;
       if (!r.ok) throw new Error(data.error || 'Something went wrong');
     } catch (e) {
       busy = false;
@@ -283,7 +283,7 @@
     const slot = `${pick.day} · ${pick.time}`;
     const btn = modal.querySelector('[data-confirm-book]');
     btn.disabled = true; btn.textContent = 'Booking…';
-    try { await fetch('/api/book', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id: leadId, slot }) }); } catch { /* demo: still confirm */ }
+    try { await MomentumApi.call('POST', '/api/book', { id: leadId, slot }); } catch { /* demo: still confirm */ }
     const card = modal.querySelector('.modal-card');
     card.dataset.done = '1';
     card.innerHTML = `<div class="booked">
